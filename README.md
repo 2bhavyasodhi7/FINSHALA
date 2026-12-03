@@ -6,7 +6,10 @@
 
 *Economic Times GenAI Hackathon 2026 — Finance & Fintech Track*
 
-[![Live Demo](https://shields.io)](https://finshala.online/)
+<a href="https://finshala.online" target="_blank">
+  <img src="https://shields.io" alt="Live Demo" />
+</a>
+
 [![Demo](https://img.shields.io/badge/▶_Demo-Watch_Now-8B6F47?style=for-the-badge)](https://youtu.be/EZbtbZWgScs)
 &nbsp;
 [![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
