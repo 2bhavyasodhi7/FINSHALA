@@ -1,3 +1,4 @@
+import { apiUrl, withAuth } from '@/lib/api';
 // ═══════════════════════════════════════════════
 // FORM 16 PDF PARSER — Browser-Compatible
 // Uses pdfjs-dist (works in Vite/browser)
@@ -22,10 +23,10 @@ export class Form16Parser {
       formData.append('password', password);
     }
 
-    const response = await fetch('https://6296-103-216-89-181.ngrok-free.app/api/parse-form16', {
+    const response = await fetch(apiUrl('/api/parse-form16'), await withAuth({
       method: 'POST',
       body: formData,
-    });
+    }));
 
     const data = await response.json();
 

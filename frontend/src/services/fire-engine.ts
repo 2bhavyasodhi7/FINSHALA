@@ -1,3 +1,4 @@
+import { apiUrl, withAuth } from '@/lib/api';
 // ═══════════════════════════════════════════════════════════════
 // FIRE ENGINE — Client-Side (Vite + React compatible)
 // Generates Lean / Regular / Fat FIRE plans from profile data
@@ -265,11 +266,11 @@ export class FIREEngine {
   public async generatePlanAsync(): Promise<FIREPlan> {
     try {
       console.log("[FIRE Engine] Attempting to call Python backend at /api/calculate-fire-plan");
-      const response = await fetch('https://6296-103-216-89-181.ngrok-free.app/api/calculate-fire-plan', {
+      const response = await fetch(apiUrl('/api/calculate-fire-plan'), await withAuth({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(this.profile),
-      });
+      }));
 
       if (!response.ok) {
         throw new Error(`Python API failed with status: ${response.status}`);
