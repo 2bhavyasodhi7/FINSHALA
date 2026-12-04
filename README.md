@@ -1,27 +1,38 @@
 <div align="center">
 
-# Finshala
+<img src="assets/readme/hero.svg" alt="Finshala — Your Money, Planned Properly" width="100%"/>
+
+<br/>
+
+<a href="https://finshala.online"><img src="https://img.shields.io/badge/LIVE_DEMO-f96835?style=flat-square&logo=vercel&logoColor=171914" alt="Live Demo"/></a>
+<a href="https://youtu.be/EZbtbZWgScs"><img src="https://img.shields.io/badge/▶_DEMO_WATCH_NOW-f96835?style=flat-square&logo=youtube&logoColor=171914" alt="Demo"/></a>
+<a href="https://react.dev"><img src="https://img.shields.io/badge/REACT_18-23271f?style=flat-square&logo=react&logoColor=f96835" alt="React"/></a>
+<a href="https://typescriptlang.org"><img src="https://img.shields.io/badge/TYPESCRIPT-23271f?style=flat-square&logo=typescript&logoColor=f3f1e8" alt="TypeScript"/></a>
+<a href="https://python.org"><img src="https://img.shields.io/badge/PYTHON_3.11-23271f?style=flat-square&logo=python&logoColor=9fbf7f" alt="Python"/></a>
+<a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/FLASK-23271f?style=flat-square&logo=flask&logoColor=f3f1e8" alt="Flask"/></a>
+<a href="https://supabase.com"><img src="https://img.shields.io/badge/SUPABASE-23271f?style=flat-square&logo=supabase&logoColor=9fbf7f" alt="Supabase"/></a>
+<a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/VITE_5.4-23271f?style=flat-square&logo=vite&logoColor=ff956f" alt="Vite"/></a>
+<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/NODE.JS_20.x-23271f?style=flat-square&logo=node.js&logoColor=9fbf7f" alt="Node.js"/></a>
+
+<br/><br/>
 
 **AI-powered financial wellness for India's 150M+ retail investors.**
-
+<br/>
 *Economic Times GenAI Hackathon 2026 — Finance & Fintech Track*
 
-[![Live Demo](https://badgen.net/badge/Live/Demo/green)](https://finshala.online)
+<br/>
 
+<img src="assets/readme/stats.svg" alt="The Information Gap in Numbers" width="100%"/>
 
-[![Demo](https://img.shields.io/badge/▶_Demo-Watch_Now-8B6F47?style=for-the-badge)](https://youtu.be/EZbtbZWgScs)
-&nbsp;
-[![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)](https://flask.palletsprojects.com)
-[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
-[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-20.x-339933?style=flat-square&logo=node.js)](https://nodejs.org/)
+<br/>
+
+<img src="assets/readme/pipeline.svg" alt="AI Shala Multi-Agent Pipeline and Tech Stack" width="100%"/>
 
 </div>
 
----
+<br/>
+
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 ## ● Table of Contents
 
@@ -39,7 +50,7 @@
 - [Team](#team)
 - [Acknowledgments](#acknowledgments)
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="the-problem-we-solve"></a>
 ## ● The Problem We Solve
@@ -63,10 +74,10 @@ India has **150+ million retail investors**, and this number is growing every da
 | Average cost of a certified financial planner | ₹25,000/year |
 | People who abandon financial apps due to complexity | 65% |
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="what-is-finshala"></a>
-## What is Finshala?
+## ● What is Finshala?
 
 A personal financial advisor costs ₹25,000–₹50,000/year. Generic apps give the same advice to everyone. **Finshala does neither.**
 
@@ -84,10 +95,10 @@ You enter your financial details once. Finshala then:
 5. **Stress-tests your money** → Runs 5,000 Monte Carlo simulations against AI generated economic crisis scenarios
 6. **Generates PDF reports** → Professional downloadable reports for Tax, Health Score, and FIRE planning
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="features"></a>
-## Features
+## ● Features
 
 ### ● FIRE Path Planner
 Month-by-month retirement projections across three scenarios — Lean, Regular, and Fat FIRE — with age-based asset allocation, SIP breakdowns by fund type, and milestone tracking up to age 85.
@@ -165,7 +176,7 @@ Conversational assistant for Indian tax and investment questions, powered by Met
 ### ● PDF Reports
 Server-generated branded reports via ReportLab — FIRE roadmap, Tax comparison, and Health Score breakdown. Download and share offline.
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="system-architecture"></a>
 ## ● System Architecture
@@ -175,19 +186,19 @@ Server-generated branded reports via ReportLab — FIRE roadmap, Tax comparison,
 ```mermaid
 graph TB
     User["👤 Indian Retail Investor"]
-    
+
     subgraph Finshala["Finshala Platform"]
         Frontend[" React SPA<br/>Vite + TypeScript"]
         NodeAPI[" Node.js API<br/>Express Gateway"]
         PythonAPI[" Python API<br/>Flask + AI Engines"]
     end
-    
+
     subgraph External["External Services"]
         Supabase[" Supabase<br/>Auth + Database"]
         HuggingFace["🤗 HuggingFace<br/>Free Inference API"]
         Ollama[" Ollama<br/>Local LLM (llama3.1:8b)"]
     end
-    
+
     User -->|"Browser"| Frontend
     Frontend -->|"Port 5173"| NodeAPI
     Frontend -->|"Port 5000"| PythonAPI
@@ -195,11 +206,11 @@ graph TB
     PythonAPI -->|"AI Shala Agents"| HuggingFace
     PythonAPI -->|"Chatbot"| Ollama
     Frontend -->|"Auth"| Supabase
-    
-    style Finshala fill:#FDF8F0,stroke:#8B6F47,stroke-width:2px
-    style Frontend fill:#61DAFB22,stroke:#61DAFB
-    style NodeAPI fill:#33993322,stroke:#339933
-    style PythonAPI fill:#3776AB22,stroke:#3776AB
+
+    style Finshala fill:#181b17,stroke:#f96835,stroke-width:2px,color:#f3f1e8
+    style Frontend fill:#23271f,stroke:#f96835,color:#f3f1e8
+    style NodeAPI fill:#23271f,stroke:#9fbf7f,color:#f3f1e8
+    style PythonAPI fill:#23271f,stroke:#ff956f,color:#f3f1e8
 ```
 
 ### Detailed Architecture (C4 — Level 2: Container)
@@ -212,20 +223,20 @@ graph LR
         Services[" Services<br/>fire-engine.ts<br/>health-score-engine.ts<br/>tax-wizard-engine.ts<br/>llm-service.ts"]
         Hooks[" Hooks<br/>useAuth, useUserProfile,<br/>useCountUp"]
     end
-    
+
     subgraph NodeBackend["Node.js Backend (Express)"]
         HealthAPI["GET /api/health"]
         LLMProxy["POST /api/llm/proxy"]
         StaticServe["Static File Serving<br/>(Production)"]
     end
-    
+
     subgraph PythonBackend["Python Backend (Flask)"]
         Form16["POST /api/parse-form16<br/>PDF Parser (pdfplumber)"]
         HealthScore["POST /api/calculate-health-score<br/>6-Dimension Engine"]
         FIREPlan["POST /api/calculate-fire-plan<br/>FIRE Engine"]
         Reports["POST /api/generate-report/:type<br/>PDF Generator (ReportLab)"]
         Chat["POST /api/chat<br/>Ollama Chatbot"]
-        
+
         subgraph AIShala["AI Shala Module"]
             Orchestrator[" Orchestrator"]
             TaxAgent[" Tax Agent"]
@@ -235,7 +246,7 @@ graph LR
             LLMClient[" LLM Client<br/>(HuggingFace Router)"]
         end
     end
-    
+
     Pages --> Services
     Pages --> Hooks
     Services --> NodeBackend
@@ -247,11 +258,11 @@ graph LR
     TaxAgent --> LLMClient
     XAIAgent --> LLMClient
     StressAgent --> LLMClient
-    
-    style Frontend fill:#f0f9ff,stroke:#61DAFB
-    style NodeBackend fill:#f0fff0,stroke:#339933
-    style PythonBackend fill:#f0f0ff,stroke:#3776AB
-    style AIShala fill:#fdf8f022,stroke:#8B6F47,stroke-width:2px,stroke-dasharray: 5 5
+
+    style Frontend fill:#23271f,stroke:#f96835,color:#f3f1e8
+    style NodeBackend fill:#23271f,stroke:#9fbf7f,color:#f3f1e8
+    style PythonBackend fill:#23271f,stroke:#ff956f,color:#f3f1e8
+    style AIShala fill:#181b17,stroke:#f96835,stroke-width:2px,stroke-dasharray: 5 5,color:#f3f1e8
 ```
 
 ### AI Shala — Agent Pipeline Flow
@@ -270,40 +281,40 @@ sequenceDiagram
 
     U->>FE: Click "Run AI Analysis"
     FE->>O: POST /api/v2/ai-shala/analyze (profile)
-    
+
     O->>T: Run Tax Agent
     T->>T: Calculate Old/New regime tax (deterministic)
     T->>LLM: "Explain this tax analysis..."
     LLM-->>T: Natural language explanation
     T-->>O: Tax result + explanation
-    
+
     O->>X: Run XAI Agent
     X->>X: Run HealthScoreEngine (deterministic)
     X->>X: Build pseudo-SHAP waterfall
     X->>LLM: "Explain this health score breakdown..."
     LLM-->>X: Empathetic narrative
     X-->>O: SHAP features + narrative
-    
+
     O->>F: Run FIRE Engine
     F->>F: Generate Lean/Regular/Fat plans (deterministic)
     F-->>O: 3 variant projections
-    
+
     O->>S: Run Stress Agent
     S->>LLM: "Generate 3 Indian economic crisis scenarios"
     LLM-->>S: 3 scenario definitions
     S->>S: Monte Carlo simulation (5,000 × 3 scenarios)
     S-->>O: Survival rates + resilience score
-    
+
     O->>G: Run GenUI Agent
     G->>G: Assemble UI component schema from all results
     G-->>O: JSON UI schema (7+ components)
-    
+
     O-->>FE: Full result + UI schema
     FE->>FE: GenUIRenderer renders dynamic dashboard
     FE-->>U: Personalized dashboard
 ```
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="genai-integration-deep-dive"></a>
 ## ● GenAI Integration Deep Dive
@@ -317,15 +328,15 @@ Finshala follows a strict separation between **mathematical computation** and **
 │  DETERMINISTIC ENGINES   │     │  GENERATIVE AI (LLMs)    │
 │  (Python / TypeScript)   │     │  (HuggingFace / Ollama)  │
 ├──────────────────────────┤     ├──────────────────────────┤
-│  Tax slab calculations │       │  Explain WHY one regime │
-│  Compound interest     │       │    is better            │
-│  SIP projections       │       │  Generate crisis        │
-│  Monte Carlo sims      │       │    scenario descriptions│
-│  Health scoring logic  │       │  Write health score     │
-│  FIRE number math      │       │    narratives           │
-│  Never asks LLM for   │        │    Answer user questions│
-│    a number              │     │  Never does math        │
-└──────────────────────────┘    └──────────────────────────┘
+│  Tax slab calculations   │     │  Explain WHY one regime  │
+│  Compound interest       │     │    is better             │
+│  SIP projections         │     │  Generate crisis         │
+│  Monte Carlo sims        │     │    scenario descriptions │
+│  Health scoring logic    │     │  Write health score      │
+│  FIRE number math        │     │    narratives            │
+│  Never asks LLM for      │     │  Answer user questions   │
+│    a number              │     │  Never does math         │
+└──────────────────────────┘     └──────────────────────────┘
 ```
 
 ### LLM Model Strategy
@@ -344,10 +355,10 @@ Parser:     Qwen 2.5 Coder 7B → Qwen 72B
 Chatbot:    Ollama llama3.1:8b (local) → HF fallback
 ```
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## ● Tech Stack
 
 | Layer | Technologies |
 |-------|-------------|
@@ -357,10 +368,10 @@ Chatbot:    Ollama llama3.1:8b (local) → HF fallback
 | AI / LLM | HuggingFace Inference API, Meta Llama 3.1 8B, Microsoft Phi-3.5 Mini, Ollama (llama3.1:8b) |
 | Auth, DB & Infra | Supabase, Vitest, Playwright, ESLint |
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="project-structure"></a>
-## Project Structure
+## ● Project Structure
 
 ```text
 finshala/
@@ -390,10 +401,18 @@ finshala/
             └── agents/     # tax, xai, stress, genui
 ```
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="running-locally"></a>
-## Running Locally
+## ● Running Locally
+
+<div align="center">
+
+<img src="assets/readme/terminal.svg" alt="Finshala Local Runtime Terminal" width="100%"/>
+
+</div>
+
+<br/>
 
 **Prerequisites:** Node.js 20+, Python 3.11+, Ollama (optional, for local chatbot)
 
@@ -421,10 +440,10 @@ curl http://localhost:5000/api/health   # Flask
 curl http://localhost:5000/api/v2/ai-shala/health
 ```
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="testing"></a>
-## 🧪 Testing
+## ● 🧪 Testing
 
 ### Run Unit Tests
 
@@ -443,10 +462,10 @@ python test_engine.py      # Tests FIRE engine
 python test_llm.py         # Tests LLM connectivity
 ```
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="impact"></a>
-## Impact & Business ROI
+## ● Impact & Business ROI
 
 | Who | Problem solved | Estimated saving |
 |-----|---------------|-----------------|
@@ -481,10 +500,10 @@ If 10,000 users complete onboarding:
 | **Youth Empowerment** | FIRE planning helps 25-year-olds see a realistic path to retirement by 40–45. |
 | **Tax Efficiency** | Directly prevents ₹25K–₹60K annual tax overpayment for millions of Indians. |
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="screenshots"></a>
-## 📸 Screenshots
+## ● 📸 Screenshots
 
 ### Tax Wizard
 ![Tax Wizard](https://raw.githubusercontent.com/aarayann/finshala/main/frontend/images/tax_wizard_page.png)
@@ -492,10 +511,10 @@ If 10,000 users complete onboarding:
 ### AI Shala — Agentic Pipeline
 ![AI Shala](https://raw.githubusercontent.com/aarayann/finshala/main/frontend/images/ai_shala_page.png)
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="team"></a>
-## Team
+## ● Team
 
 | Name | LinkedIn |
 |------|----------|
@@ -504,10 +523,10 @@ If 10,000 users complete onboarding:
 | Harsh Mittal | [harshm1111](https://www.linkedin.com/in/harshm1111/) |
 | Härshit Bhalia | [härshit-bhalia](https://www.linkedin.com/in/h%C3%A4rshit-bhalia-76319128a/) |
 
----
+<img src="assets/readme/divider.svg" width="100%" height="2" alt=""/>
 
 <a id="acknowledgments"></a>
-## 🙏 Acknowledgments
+## ● 🙏 Acknowledgments
 
 - **Economic Times & Unstop** — For organizing the ET GenAI Hackathon 2026
 - **HuggingFace** — For the free inference API that makes GenAI accessible to everyone
@@ -516,12 +535,18 @@ If 10,000 users complete onboarding:
 - **shadcn/ui** + **Radix UI** — For the beautiful, accessible component library
 - **The open-source community** — For React, Vite, Flask, ReportLab, and hundreds of other tools that made this possible
 
----
+<br/>
 
 <div align="center">
 
+<img src="assets/readme/footer.svg" alt="Finshala — One profile, a plan you can act on" width="100%"/>
+
+<br/>
+
 Built with ❤️ for India's financial future &nbsp;·&nbsp; ET GenAI Hackathon 2026
 
-<img src="https://img.shields.io/badge/Made_in-India_🇮🇳-orange?style=for-the-badge" alt="Made in India" />
+<br/>
+
+<img src="https://img.shields.io/badge/MADE_IN-INDIA_🇮🇳-f96835?style=flat-square&labelColor=23271f" alt="Made in India" />
 
 </div>
