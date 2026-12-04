@@ -533,7 +533,7 @@ If 10,000 users complete onboarding:
 - **Meta AI** — For open-sourcing Llama 3.1
 - **Supabase** — For the generous free tier on authentication and database
 - **shadcn/ui** + **Radix UI** — For the beautiful, accessible component library
-- **The open-source community** — For React, Vite, Flask, ReportLab, and hundreds of other tools that made this possible
+- **The open-source community** — For React, Vite, Flask, ReportLab, and hundreds of other tools that made this possible.
 
 <br/>
 
